@@ -1,0 +1,5 @@
+{
+  "name": "Universal Data Analyzer",
+  "description": "A universal, dark-themed AI data analyzer that automatically generates dynamic dashboards, insights, and forecasts from your data files.",
+  "requestFramePermissions": []
+}
